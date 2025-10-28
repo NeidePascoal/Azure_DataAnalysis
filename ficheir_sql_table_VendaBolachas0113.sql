@@ -1,0 +1,8 @@
+SELECT TOP (1000) [Customer_ID]
+      ,[Order_ID]
+      ,[Product]
+      ,[Units_Sold]
+      ,[Date]
+      ,[Revenue]
+      ,[Cost]
+  FROM [dbo].[VendaBolachas0113]
