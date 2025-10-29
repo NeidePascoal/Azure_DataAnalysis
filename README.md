@@ -3,8 +3,6 @@ O projeto teve início a partir de um arquivo de dados em formato CSV, armazenad
 
 # 🍪 Análise de Vendas de Bolachas
 
-Este projeto tem como objetivo realizar a **análise e visualização de dados de vendas de bolachas**, utilizando ferramentas de **Big Data** e **Data Analytics** na Azure. O foco está na extração, transformação, modelagem e visualização dos dados para apoiar decisões estratégicas.
-
 ---
 
 ## 🚀 Tecnologias Utilizadas
