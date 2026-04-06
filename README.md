@@ -1,55 +1,75 @@
-# Azure_DataAnalysis
-O projeto teve início a partir de um arquivo de dados em formato CSV, armazenado na plataforma Microsoft Azure. Os dados foram processados por meio de um pipeline de ETL, responsável pela extração, transformação e carregamento das informações. Em seguida, foram analisados no ambiente de Big Data do Azure Synapse Analytics, utilizando o Apache Spark para modelagem, análise estatística e visualização dos resultados.
+ ## Data Analysis Project in Azure Ecosystem 
+This project was developed within a cloud environment using the Microsoft Azure ecosystem, with the objective of demonstrating end-to-end data engineering and analytics capabilities, from data ingestion to visualization.
 
-# 🍪 Análise de Vendas de Bolachas
+📌 Project Description
 
----
+The project consisted of building a complete data pipeline, starting with file storage in an Azure Data Lake. The data was then processed through an ETL pipeline in Azure Data Factory, responsible for data extraction, transformation, and loading.
+After processing, the data was analyzed in Azure Synapse Analytics, where statistical analysis and data exploration techniques were applied, followed by the visualization of results.
 
-## 🚀 Tecnologias Utilizadas
+🎯 Objective
+To develop an end-to-end data analytics solution capable of:
+Automating data processing workflows
+Extracting actionable insights from sales data
+Demonstrating proficiency in cloud-based data tools
 
-- **Linguagens:** Python (com **PySpark** e **Pandas**)  
-- **Visualização:** Matplotlib  
-- **Ambiente:** Azure Synapse Analytics  
+🛠️ Technologies Used
+Programming Language: Python, pandas (data manipulation and analysis)
+Data Visualization: Matplotlib
+Platforms & Tools: Azure Data Factory (ETL orchestration), Azure Synapse Analytics (data querying and analysis) and Azure Data Studio
 
----
+⚙️ How to Run the Project (VS Code)
+✅ 1. Install Prerequisites
+Make sure you have installed: Python (version 3.8 or higher) and Visual Studio Code
+✅ 2. Install Required VS Code Extensions
+In VS Code, install: Python (by Microsoft) \ Jupyter (by Microsoft)
+✅ 3. Install Python Libraries
+Open terminal in VS Code and run: pip install pandas matplotlib
+✅ 4. Open the Project
+Open VS Code
+Click File → Open Folder
+Select your project folder
+✅ 5. Run the Notebook
+Open file:
+RelatorioBolachas13 (1).ipynb
+Select Python kernel (top right in VS Code)
+Run cells step-by-step:
+Click Run ▶️ on each cell
+Or use: Shift + Enter
+✅ 6. Dataset Location
+Make sure the file:
+ficheiro_csv_BolachasFiltradas13.csv
+Is in the same folder as the notebook OR Update the file path inside the notebook:
+df = pd.read_csv("ficheiro_csv_BolachasFiltradas13.csv")
 
-## ⚙️ Como Executar
+⚙️ Data Pipeline
+1. Data Ingestion
+Uploaded BolachasFiltradas13.csv to Azure Data Lake
+2. Data Processing (ETL)
+Orchestrated using Azure Data Factory
+Data transformation and structuring
+3. Storage & Querying
+Integrated with Azure Synapse Analytics for analytical processing
 
-1. Certifique-se de que o ambiente possui as bibliotecas necessárias:  
-   ```bash
-   pip install pandas matplotlib
+📊 Analysis Steps
+1. Data Extraction
+Imported dataset (700 rows, 7 columns)
+Performed initial data validation
+2. Data Cleaning & Transformation
+Standardized and renamed columns (e.g., OrderID, Product, Sales)
+Adjusted formats and rounded monetary values
+3. Exploratory Data Analysis
+Created derived metrics:
+Profit
+Profit per unit
+Calculated descriptive statistics (mean, minimum, maximum)
+Aggregated sales and costs by product type
+4. Data Visualization
+Developed line charts to analyze trends in:
+Sales
+Costs
+Units sold
+💡 Results & Impact
 
-2. Carregue o arquivo .csv na sua fonte de dados (por exemplo, Azure Data Lake).
+The project enabled the identification of product performance patterns, analysis of sales trends, and evaluation of profitability, supporting data-driven decision-making.
 
-3. Abra e execute o notebook RelatorioBolachas13-1.ipynb célula por célula
-
-📊 Etapas do Projeto
-1. Extração dos Dados
-
-Importação do arquivo BolachasFiltradas13.csv.
-
-Verificação inicial do conjunto (700 linhas e 7 colunas).
-
-2. Limpeza e Transformação
-
-Renomeação das colunas para português (PedidoID, Produto, Vendas, etc.).
-
-Arredondamento dos valores monetários para duas casas decimais.
-
-3. Análise dos Dados
-
-Criação das colunas Lucro e Lucro por Bolacha.
-
-Cálculo de estatísticas básicas (média, máximo, mínimo) da coluna Vendas.
-
-Agregação para obter vendas e custos totais por tipo de produto.
-
-4. Visualização
-
-Criação de gráficos de linha com Matplotlib para representar a evolução das vendas, custos e unidades vendidas.
-
-👩‍💻 Autores
-
-Neide Varela Pascoal —Data Analyst
-
-CESAE
+The project enabled the identification of product performance patterns, analysis of sales trends, and evaluation of profitability, supporting data-driven decision-making.
